@@ -1,0 +1,156 @@
+{
+  "goal": "Research Guido van Rossum to establish his identity, current role and organization, career history, education, public profiles, major projects, and publications/talks",
+  "sub_questions": [
+    {
+      "id": "identity",
+      "question": "Who is Guido van Rossum and what is he primarily known for?",
+      "dimension": "entity",
+      "preferred_sources": [
+        "Wikipedia",
+        "official biography",
+        "news articles",
+        "interviews"
+      ],
+      "required_evidence": "Multiple sources confirming his identity, role as creator/designer of Python, and key biographical details (nationality, background)",
+      "priority": "high",
+      "freshness": "any"
+    },
+    {
+      "id": "current_role",
+      "question": "What is Guido van Rossum's current job title and primary responsibilities?",
+      "dimension": "claim",
+      "preferred_sources": [
+        "official company website",
+        "LinkedIn profile",
+        "recent news articles from 2026",
+        "official announcements",
+        "company press releases"
+      ],
+      "required_evidence": "Confirmed job title and description from official source dated 2026 or most recent available",
+      "priority": "high",
+      "freshness": "current"
+    },
+    {
+      "id": "current_organization",
+      "question": "What organization does Guido van Rossum currently work for?",
+      "dimension": "entity",
+      "preferred_sources": [
+        "company website",
+        "LinkedIn profile",
+        "news announcements",
+        "company press releases",
+        "tech employment announcements"
+      ],
+      "required_evidence": "Current employer name confirmed from official source from 2026 or latest available",
+      "priority": "high",
+      "freshness": "current"
+    },
+    {
+      "id": "career_history",
+      "question": "What were Guido van Rossum's previous roles and employers throughout his career?",
+      "dimension": "claim",
+      "preferred_sources": [
+        "Wikipedia",
+        "LinkedIn profile",
+        "biographical articles",
+        "news archives",
+        "tech company career pages"
+      ],
+      "required_evidence": "Documented roles with organization names, approximate dates, and job titles for at least 3 major positions",
+      "priority": "medium",
+      "freshness": "historical"
+    },
+    {
+      "id": "education",
+      "question": "What is Guido van Rossum's educational background (universities, degrees)?",
+      "dimension": "claim",
+      "preferred_sources": [
+        "Wikipedia",
+        "biographical sources",
+        "university records mentions",
+        "LinkedIn"
+      ],
+      "required_evidence": "University name(s) and degree(s) with field of study confirmed from credible sources",
+      "priority": "medium",
+      "freshness": "historical"
+    },
+    {
+      "id": "public_profiles",
+      "question": "What verified public profiles does Guido van Rossum maintain online?",
+      "dimension": "source_type",
+      "preferred_sources": [
+        "GitHub",
+        "LinkedIn",
+        "Twitter/X",
+        "official personal website",
+        "conference speaker profiles",
+        "Python Software Foundation"
+      ],
+      "required_evidence": "URLs and verification of at least 2-3 active public profiles with recent activity",
+      "priority": "medium",
+      "freshness": "current"
+    },
+    {
+      "id": "major_projects",
+      "question": "What are the major projects Guido van Rossum has created or led?",
+      "dimension": "claim",
+      "preferred_sources": [
+        "GitHub",
+        "project repositories",
+        "news articles",
+        "Wikipedia",
+        "official Python documentation",
+        "Python Enhancement Proposals (PEPs)",
+        "Python Software Foundation"
+      ],
+      "required_evidence": "Confirmed project names with descriptions and van Rossum's role, with at least 3-4 major projects",
+      "priority": "medium",
+      "freshness": "any"
+    },
+    {
+      "id": "publications_talks",
+      "question": "What publications, talks, or media appearances has Guido van Rossum been involved in?",
+      "dimension": "claim",
+      "preferred_sources": [
+        "PyCon and Python conference websites",
+        "YouTube",
+        "Python Enhancement Proposals (PEPs)",
+        "Python Software Foundation announcements",
+        "tech publication databases",
+        "news articles",
+        "author profiles"
+      ],
+      "required_evidence": "List of at least 3 talks, presentations, or published articles with dates and titles",
+      "priority": "medium",
+      "freshness": "any"
+    }
+  ],
+  "queries": [
+    "Guido van Rossum Python creator biography",
+    "Guido van Rossum current job 2026",
+    "Guido van Rossum current employer",
+    "Guido van Rossum career history roles",
+    "Guido van Rossum education university degree",
+    "Guido van Rossum GitHub LinkedIn Twitter",
+    "Guido van Rossum projects Python",
+    "Guido van Rossum talks presentations interviews",
+    "Guido van Rossum Microsoft 2024 2025 2026",
+    "Guido van Rossum Python Enhancement Proposals PEPs"
+  ],
+  "continue_conditions": [
+    "If current role/organization results are vague or from before 2025, search for more recent announcements and company press releases",
+    "If public profile URLs are incomplete, search specifically for each platform (GitHub, LinkedIn, Twitter/X)",
+    "If career history gaps exist, search for employment records from specific years and companies",
+    "If education details are missing, search specifically for university affiliations and degree information",
+    "If major projects lack sufficient detail, search for specific project names and PEP references"
+  ],
+  "stop_conditions": [
+    "Identity confirmed with multiple sources and key biographical details established",
+    "Current role, title, and organization documented from 2026 or most recent official source",
+    "At least 4 previous roles documented with dates and organizations",
+    "Educational background confirmed (universities and degrees)",
+    "At least 2-3 verified public profiles located with URLs",
+    "At least 3-4 major projects identified and documented",
+    "At least 3 publications, talks, or media appearances documented with dates"
+  ]
+}

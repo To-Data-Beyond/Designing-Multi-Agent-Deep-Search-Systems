@@ -1,0 +1,1 @@
+{"round": 1, "decision": {"decision": "STOP", "unanswered": [], "reasons": ["hard limit: reached max_rounds=1, less than 15% of the budget remains"], "next_queries": []}, "new_evidence": 48, "verdicts": {"confirmed": 48, "contradicted": 0, "unverifiable": 0, "outdated": 0}}

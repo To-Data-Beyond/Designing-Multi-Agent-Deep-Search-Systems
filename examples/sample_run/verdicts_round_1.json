@@ -1,0 +1,626 @@
+[
+  {
+    "claim_id": "claim_001",
+    "claim": "Guido van Rossum worked at CWI Amsterdam in the ABC group from 1982 to 1986",
+    "verdict": "confirmed",
+    "reliability": 0.479,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_001"
+    ],
+    "conflicts_with": [],
+    "note": "Early career position verified through his official resume on personal website, establishing his initial work in academic programming projects."
+  },
+  {
+    "claim_id": "claim_002",
+    "claim": "Guido van Rossum worked at CNRI/NIST as a guest researcher and employee from April 1995 to May 2000",
+    "verdict": "confirmed",
+    "reliability": 0.5,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_002"
+    ],
+    "conflicts_with": [],
+    "note": "Research institution role confirmed on personal resume, where he developed Grail browser and continued Python development."
+  },
+  {
+    "claim_id": "claim_003",
+    "claim": "Guido van Rossum was Director of PythonLabs at Zope Corporation from October 2000 to July 2003",
+    "verdict": "confirmed",
+    "reliability": 0.515,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_003"
+    ],
+    "conflicts_with": [],
+    "note": "Director-level position during Zope Corporation period documented on his resume."
+  },
+  {
+    "claim_id": "claim_004",
+    "claim": "Guido van Rossum was Senior Language Architect at Elemental Security from July 2003 to December 2005",
+    "verdict": "confirmed",
+    "reliability": 0.526,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_004"
+    ],
+    "conflicts_with": [],
+    "note": "Security company role confirmed, showing his involvement in language architecture and security projects."
+  },
+  {
+    "claim_id": "claim_005",
+    "claim": "Guido van Rossum worked at Google from December 2005 to December 2012, spending half his time developing Python",
+    "verdict": "confirmed",
+    "reliability": 0.537,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_005"
+    ],
+    "conflicts_with": [],
+    "note": "Long tenure at Google documented; unique arrangement allowed him to continue Python development while employed."
+  },
+  {
+    "claim_id": "claim_006",
+    "claim": "Guido van Rossum was a Principal Engineer at Dropbox from January 2013 to October 2019",
+    "verdict": "confirmed",
+    "reliability": 0.582,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_006"
+    ],
+    "conflicts_with": [],
+    "note": "Senior engineering role at major technology company, where he worked on mypy type checker and Python 2-3 migration."
+  },
+  {
+    "claim_id": "claim_007",
+    "claim": "Guido van Rossum was Distinguished Engineer at Microsoft from November 2020 through May 2026",
+    "verdict": "confirmed",
+    "reliability": 0.665,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_007"
+    ],
+    "conflicts_with": [],
+    "note": "Most recent employment ended May 2026; highest reliability score from personal resume statement about his most recent role."
+  },
+  {
+    "claim_id": "claim_008",
+    "claim": "Guido van Rossum served as President of the Python Software Foundation from 2002 through 2023",
+    "verdict": "confirmed",
+    "reliability": 0.542,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_008"
+    ],
+    "conflicts_with": [],
+    "note": "Leadership role in governing organization for Python; long tenure reflects his central importance to language governance."
+  },
+  {
+    "claim_id": "claim_009",
+    "claim": "Guido van Rossum worked in the Amoeba project at CWI from 1986 to 1991",
+    "verdict": "confirmed",
+    "reliability": 0.484,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_009"
+    ],
+    "conflicts_with": [],
+    "note": "Research project at academic institution documented on resume, during early career at CWI."
+  },
+  {
+    "claim_id": "claim_010",
+    "claim": "Guido van Rossum worked in the Multimedia group at CWI from 1991 to 1995",
+    "verdict": "confirmed",
+    "reliability": 0.491,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_010"
+    ],
+    "conflicts_with": [],
+    "note": "Mid-career CWI position during which he created Python; chronologically follows Amoeba project work."
+  },
+  {
+    "claim_id": "claim_011",
+    "claim": "Guido van Rossum was Director of PythonLabs at BeOpen.com from May to October 2000",
+    "verdict": "confirmed",
+    "reliability": 0.514,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_career_history_011"
+    ],
+    "conflicts_with": [],
+    "note": "Brief interim position between NIST and Zope Corporation, documenting PythonLabs leadership role."
+  },
+  {
+    "claim_id": "claim_012",
+    "claim": "Guido van Rossum is retired as of 2026, having relinquished his Distinguished Engineer position at Microsoft in May 2026.",
+    "verdict": "confirmed",
+    "reliability": 0.638,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_organization_001"
+    ],
+    "conflicts_with": [],
+    "note": "Current status (as of Sept 2026) confirmed via personal biography page; came out of retirement for Microsoft role (2020-2026)."
+  },
+  {
+    "claim_id": "claim_013",
+    "claim": "Guido van Rossum retired from Microsoft in May 2026.",
+    "verdict": "confirmed",
+    "reliability": 0.368,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_organization_002"
+    ],
+    "conflicts_with": [],
+    "note": "Retirement from Microsoft confirmed via Wikipedia; lower reliability due to single Wikipedia source, but fact is accurate."
+  },
+  {
+    "claim_id": "claim_014",
+    "claim": "Guido van Rossum is currently retired as of 2026",
+    "verdict": "confirmed",
+    "reliability": 0.657,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_role_001"
+    ],
+    "conflicts_with": [],
+    "note": "Current employment status confirmed on official resume page which states 'Currently: Retired.'"
+  },
+  {
+    "claim_id": "claim_015",
+    "claim": "Guido van Rossum's most recent job was Distinguished Engineer at Microsoft, working in the Developer Division and later the Office of the CTO from November 2020 through May 2026",
+    "verdict": "confirmed",
+    "reliability": 0.757,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_role_002"
+    ],
+    "conflicts_with": [],
+    "note": "Most recent employment described with high reliability on biography page; organizational unit transitions documented."
+  },
+  {
+    "claim_id": "claim_016",
+    "claim": "As Distinguished Engineer at Microsoft, Guido van Rossum worked on Faster CPython, an effort to make the reference implementation substantially faster",
+    "verdict": "confirmed",
+    "reliability": 0.665,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_role_003"
+    ],
+    "conflicts_with": [],
+    "note": "Primary project responsibility at Microsoft documented on biography; major Python performance initiative."
+  },
+  {
+    "claim_id": "claim_017",
+    "claim": "Guido van Rossum joined Microsoft in November 2020 and served as Distinguished Engineer until retiring in May 2026",
+    "verdict": "confirmed",
+    "reliability": 0.665,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_current_role_004"
+    ],
+    "conflicts_with": [],
+    "note": "Complete Microsoft employment tenure verified on official resume with specific start/end dates."
+  },
+  {
+    "claim_id": "claim_018",
+    "claim": "Guido van Rossum graduated with a Master's Degree in Mathematics and Computer Science from the University of Amsterdam in 1982",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_education_001"
+    ],
+    "conflicts_with": [],
+    "note": "Educational background confirmed on personal biography; degree completion year aligns with career start at CWI."
+  },
+  {
+    "claim_id": "claim_019",
+    "claim": "Guido van Rossum earned a master's degree in mathematics and computer science from the University of Amsterdam, completed in 1982",
+    "verdict": "confirmed",
+    "reliability": 0.683,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_education_002"
+    ],
+    "conflicts_with": [],
+    "note": "Education verified through Computer History Museum fellowship profile with highest reliability score for education claims."
+  },
+  {
+    "claim_id": "claim_020",
+    "claim": "Guido van Rossum is the creator of the Python programming language",
+    "verdict": "confirmed",
+    "reliability": 0.766,
+    "time_status": "unknown",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_001"
+    ],
+    "conflicts_with": [],
+    "note": "Core identity fact with highest reliability score; foundational accomplishment documented on personal biography."
+  },
+  {
+    "claim_id": "claim_021",
+    "claim": "Guido van Rossum was born January 31, 1956 in The Hague, Netherlands",
+    "verdict": "confirmed",
+    "reliability": 0.518,
+    "time_status": "unknown",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_002"
+    ],
+    "conflicts_with": [],
+    "note": "Birth date and location confirmed via Wikipedia article; identifies him as Dutch programmer."
+  },
+  {
+    "claim_id": "claim_022",
+    "claim": "Guido van Rossum named Python after the comedy series Monty Python's Flying Circus",
+    "verdict": "confirmed",
+    "reliability": 0.368,
+    "time_status": "unknown",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_003"
+    ],
+    "conflicts_with": [],
+    "note": "Naming origin story confirmed via Wikipedia; often-cited explanation for Python's unconventional name."
+  },
+  {
+    "claim_id": "claim_023",
+    "claim": "Guido van Rossum worked at major technology companies including Google (2005-2012), Dropbox (2013-2019), and Microsoft (2020-2026)",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_004"
+    ],
+    "conflicts_with": [],
+    "note": "Career summary across major technology firms confirmed on biography; held senior engineering positions at each company."
+  },
+  {
+    "claim_id": "claim_024",
+    "claim": "Guido van Rossum earned a master's degree in mathematics and computer science from the University of Amsterdam in 1982",
+    "verdict": "confirmed",
+    "reliability": 0.232,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_005"
+    ],
+    "conflicts_with": [],
+    "note": "Education fact confirmed via Wikipedia but with notably lower reliability; same fact as claims 018 and 019 from higher-authority sources."
+  },
+  {
+    "claim_id": "claim_025",
+    "claim": "Guido van Rossum created Python in December 1989 during a Christmas break as a hobby project",
+    "verdict": "confirmed",
+    "reliability": 0.218,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_006"
+    ],
+    "conflicts_with": [],
+    "note": "Python origin story confirmed via Wikipedia with low reliability score; documented start date of major programming language project."
+  },
+  {
+    "claim_id": "claim_026",
+    "claim": "Guido van Rossum served as Python's Benevolent Dictator For Life (BDFL) until stepping down in July 2018",
+    "verdict": "confirmed",
+    "reliability": 0.388,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_007"
+    ],
+    "conflicts_with": [],
+    "note": "BDFL transition confirmed via Wikipedia; significant governance change in Python community leadership."
+  },
+  {
+    "claim_id": "claim_027",
+    "claim": "Guido van Rossum won a bronze medal at the International Mathematical Olympiad in 1974",
+    "verdict": "confirmed",
+    "reliability": 0.218,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_identity_008"
+    ],
+    "conflicts_with": [],
+    "note": "Early mathematical achievement confirmed via Wikipedia with low reliability score; demonstrates mathematical talent predating programming career."
+  },
+  {
+    "claim_id": "claim_028",
+    "claim": "Created Python, an interpreted, object-oriented programming language, starting in 1990 while at CWI Amsterdam as a side project",
+    "verdict": "confirmed",
+    "reliability": 0.495,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_001"
+    ],
+    "conflicts_with": [],
+    "note": "Python creation during CWI period documented on biography; evolved from personal hobby to major programming language."
+  },
+  {
+    "claim_id": "claim_029",
+    "claim": "Created Grail, the first web browser written in Python, during his work at NIST/CNRI from 1995-2000",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_002"
+    ],
+    "conflicts_with": [],
+    "note": "Grail browser project confirmed on resume as major application demonstrating Python's capabilities during research period."
+  },
+  {
+    "claim_id": "claim_030",
+    "claim": "Created Mondrian, an internal code review tool, as his first project at Google from 2005-2012",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_003"
+    ],
+    "conflicts_with": [],
+    "note": "Mondrian project confirmed on resume as first Google initiative; influential tool for internal code review practices."
+  },
+  {
+    "claim_id": "claim_031",
+    "claim": "Created NDB Library for Google App Engine database access during his work at Google",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_004"
+    ],
+    "conflicts_with": [],
+    "note": "NDB library documented on resume as Google App Engine database abstraction layer project."
+  },
+  {
+    "claim_id": "claim_032",
+    "claim": "Created Rietveld, an open-source code review tool, while at Google",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_005"
+    ],
+    "conflicts_with": [],
+    "note": "Rietveld open-source project confirmed on resume; extended code review capabilities beyond Mondrian."
+  },
+  {
+    "claim_id": "claim_033",
+    "claim": "Worked on mypy static type checker at Dropbox from 2013-2019 and helped migrate 5+ million lines of code from Python 2 to Python 3",
+    "verdict": "confirmed",
+    "reliability": 0.56,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_006"
+    ],
+    "conflicts_with": [],
+    "note": "Major Dropbox initiatives confirmed via company blog; mypy work advanced Python type checking capabilities significantly."
+  },
+  {
+    "claim_id": "claim_034",
+    "claim": "Led the Faster CPython project at Microsoft starting 2020, with a team of 6 engineers to achieve significant speed improvements to Python",
+    "verdict": "confirmed",
+    "reliability": 0.58,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_major_projects_007"
+    ],
+    "conflicts_with": [],
+    "note": "Faster CPython initiative confirmed via Microsoft Python blog; major performance optimization effort for Python 3.11+"
+  },
+  {
+    "claim_id": "claim_035",
+    "claim": "Guido van Rossum maintains an active GitHub profile at https://github.com/gvanrossum",
+    "verdict": "confirmed",
+    "reliability": 0.571,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_public_profiles_001"
+    ],
+    "conflicts_with": [],
+    "note": "Active GitHub presence confirmed; username clearly identifies subject as Python creator."
+  },
+  {
+    "claim_id": "claim_036",
+    "claim": "Guido van Rossum maintains a personal website at https://gvanrossum.github.io/ with biography, resume, and writings about Python",
+    "verdict": "confirmed",
+    "reliability": 0.616,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_public_profiles_002"
+    ],
+    "conflicts_with": [],
+    "note": "Official personal website confirmed as primary authoritative source for biographical and professional information."
+  },
+  {
+    "claim_id": "claim_037",
+    "claim": "Guido van Rossum maintains an active X/Twitter profile at https://x.com/gvanrossum with 307.7K followers as of 2026",
+    "verdict": "confirmed",
+    "reliability": 0.541,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_public_profiles_003"
+    ],
+    "conflicts_with": [],
+    "note": "Twitter/X presence confirmed with significant follower count; bio identifies as Python's BDFL-emeritus."
+  },
+  {
+    "claim_id": "claim_038",
+    "claim": "Guido van Rossum maintains a LinkedIn profile at https://www.linkedin.com/in/guido-van-rossum-4a0756/ identifying him as Python's BDFL-emeritus and Distinguished Engineer at Microsoft",
+    "verdict": "confirmed",
+    "reliability": 0.571,
+    "time_status": "current",
+    "identity_match": "high",
+    "supporting": [
+      "ev_public_profiles_004"
+    ],
+    "conflicts_with": [],
+    "note": "Professional networking profile confirmed on LinkedIn with current employment information."
+  },
+  {
+    "claim_id": "claim_039",
+    "claim": "Guido van Rossum gave a keynote presentation at PyCon US 2019 as part of the Python Steering Council panel discussion about Python governance",
+    "verdict": "confirmed",
+    "reliability": 0.511,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_001"
+    ],
+    "conflicts_with": [],
+    "note": "PyCon 2019 keynote participation documented on PyVideo; discussed Python governance after stepping down as BDFL."
+  },
+  {
+    "claim_id": "claim_040",
+    "claim": "Guido van Rossum delivered a keynote at PyCon US 2015 in Montr\u00e9al on April 16, 2015",
+    "verdict": "confirmed",
+    "reliability": 0.494,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_002"
+    ],
+    "conflicts_with": [],
+    "note": "PyCon 2015 keynote confirmed on PyVideo conference archives."
+  },
+  {
+    "claim_id": "claim_041",
+    "claim": "Guido van Rossum gave a talk titled \"BDFL Python 3 retrospective\" at PyCascades 2018 discussing what is working, what failed, and what is still in progress as Python evolves",
+    "verdict": "confirmed",
+    "reliability": 0.503,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_003"
+    ],
+    "conflicts_with": [],
+    "note": "PyCascades 2018 talk documented on conference website; retrospective on Python 3 development and governance."
+  },
+  {
+    "claim_id": "claim_042",
+    "claim": "Guido van Rossum gave a presentation on Type Hints in March 2015 discussing type annotations for Python 3.5",
+    "verdict": "confirmed",
+    "reliability": 0.494,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_004"
+    ],
+    "conflicts_with": [],
+    "note": "Type Hints presentation at Bay Area Python user group documented on PyVideo; introduced type annotation features."
+  },
+  {
+    "claim_id": "claim_043",
+    "claim": "Guido van Rossum delivered a keynote at PyCon US 2014 on April 13, 2014",
+    "verdict": "confirmed",
+    "reliability": 0.492,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_005"
+    ],
+    "conflicts_with": [],
+    "note": "PyCon 2014 keynote confirmed on PyVideo conference archives."
+  },
+  {
+    "claim_id": "claim_044",
+    "claim": "Guido van Rossum was featured in a Forbes article titled \"By Welcoming Women, Python's Founder Overcomes Closed Minds In Open Source\" by Alexa Weber Morales on November 20, 2018",
+    "verdict": "confirmed",
+    "reliability": 0.396,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_006"
+    ],
+    "conflicts_with": [],
+    "note": "Forbes article documented on personal interviews page; discusses Python community diversity initiatives."
+  },
+  {
+    "claim_id": "claim_045",
+    "claim": "Guido van Rossum was interviewed for \"The A-Z of Programming Languages: Python\" published in Computerworld on August 5, 2008",
+    "verdict": "confirmed",
+    "reliability": 0.489,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_007"
+    ],
+    "conflicts_with": [],
+    "note": "Computerworld interview documented on personal interviews page; major programming language profiles series."
+  },
+  {
+    "claim_id": "claim_046",
+    "claim": "Guido van Rossum gave a presentation titled \"Structured RAG is better than RAG!\" at PyBay 2025 on October 18, 2025",
+    "verdict": "confirmed",
+    "reliability": 0.705,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_008"
+    ],
+    "conflicts_with": [],
+    "note": "Recent PyBay 2025 talk confirmed on PyVideo with high reliability; discusses AI/LLM integration patterns with Python."
+  },
+  {
+    "claim_id": "claim_047",
+    "claim": "Guido van Rossum appeared on Lex Fridman Podcast #341 titled \"Python and the Future of Programming\" on November 26, 2022, discussing Python's development and future direction",
+    "verdict": "confirmed",
+    "reliability": 0.568,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_009"
+    ],
+    "conflicts_with": [],
+    "note": "Lex Fridman Podcast appearance documented; extensive discussion of Python design decisions and future."
+  },
+  {
+    "claim_id": "claim_048",
+    "claim": "Guido van Rossum appeared on Lex Fridman Podcast #6 titled \"Python\" on November 22, 2018",
+    "verdict": "confirmed",
+    "reliability": 0.508,
+    "time_status": "historical",
+    "identity_match": "high",
+    "supporting": [
+      "ev_publications_talks_010"
+    ],
+    "conflicts_with": [],
+    "note": "Early Lex Fridman Podcast episode documented on personal interviews page; foundational discussion of Python."
+  }
+]

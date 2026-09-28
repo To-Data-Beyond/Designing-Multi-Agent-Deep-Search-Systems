@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy per benchmark subject. Fill 'truth' with values you verified by hand; each field lists acceptable variants (lower-case substrings).",
+  "subject": "Full Name",
+  "anchors": "Employer, title, city",
+  "truth": {
+    "current_role": ["applied scientist"],
+    "current_organization": ["company x"],
+    "education": ["aalto university"]
+  },
+  "gold_source_domains": ["companyx.com", "aalto.fi"],
+  "min_conflicts": 0,
+  "min_rounds": 1,
+  "max_rounds": 3
+}
