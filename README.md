@@ -4,6 +4,8 @@
 > Validation, and Iterative Research Workflows* (Youssef Hosni, To Data & Beyond).
 > Each module maps to a chapter; see the code map below.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. The book is a free ebook with its own page there: [Designing Multi-Agent Deep Search Systems](https://todatabeyond.com/books/designing-multi-agent-deep-search-systems). There is also a [video course](https://todatabeyond.com/courses/designing-multi-agent-deep-search-systems).
+
 Companion code for the workshop **Building a Multi-Agent Deep Search System** and the
 book **Designing Multi-Agent Deep Search Systems**. It researches a person from public
 sources and returns a structured, cited profile, using the architecture from the
